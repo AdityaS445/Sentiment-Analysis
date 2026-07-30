@@ -1,0 +1,16 @@
+# Web app framework
+streamlit>=1.32
+
+# Data handling
+pandas>=2.0
+numpy>=1.26
+
+# NLP / TF-IDF / classic ML
+scikit-learn>=1.4
+
+# Charts (confusion matrix heatmap)
+matplotlib>=3.8
+seaborn>=0.13
+
+# Testing
+pytest>=8.0

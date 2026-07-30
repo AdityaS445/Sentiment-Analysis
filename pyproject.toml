@@ -1,0 +1,9 @@
+[project]
+name = "sentiment-analysis-app"
+version = "1.0.0"
+description = "A TF-IDF + Logistic Regression sentiment classifier with a Streamlit front end."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
